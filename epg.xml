@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="MOTTO 24/7 EPG">
 
@@ -8,6 +9,27 @@
   <channel id="judgejudy.motto">
     <display-name>Τζατζ Τζούτζις</display-name>
     <display-name>JUDGE JUDY</display-name>
+  </channel>
+
+  <channel id="ilovelucy.motto">
+    <display-name>I LOVE LUCY</display-name>
+  </channel>
+
+  <channel id="inkmaster.motto">
+    <display-name>INK MASTER</display-name>
+  </channel>
+
+  <channel id="pawnstars.motto">
+    <display-name>PAWN STARS</display-name>
+  </channel>
+
+  <channel id="rupaulsdragrace.motto">
+    <display-name>RUPAUL'S DRAG RACE</display-name>
+  </channel>
+
+  <channel id="thevoiceuk.motto">
+    <display-name>THE VOICE UK</display-name>
+    <display-name>THE VOICE</display-name>
   </channel>
 
   <programme start="20261124000000 +0200" stop="20991231235959 +0200" channel="goldengirls.motto">
@@ -23,6 +45,47 @@
     <desc lang="el">Η αγαπημένη μας δικαστίνα μοιράζει δικαιοσύνη, προσβολές και εγκεφαλικά! Απίθανες υποθέσεις, ψεύτες, απατεώνες και πρώην που μαλλιοτραβιούνται για 50 δολάρια. Η Τζούτζις δεν χαρίζεται σε κανέναν. Το δικαστήριο συνεδριάζει 24 ώρες το 24ωρο, χωρίς διακοπή και χωρίς έλεος!</desc>
     <category lang="el">Δικαστικό ξεκατίνιασμα</category>
     <icon src="https://i.postimg.cc/J41ZjTR9/download.webp"/>
+  </programme>
+
+  <programme start="20261210000000 +0200" stop="20991231235959 +0200" channel="ilovelucy.motto">
+    <title lang="el">Μαραθώνιος I Love Lucy</title>
+    <desc lang="el">Η θρυλική κωμωδία του 1951 που άλλαξε για πάντα την ιστορία της τηλεόρασης. Η ακαταμάχητη Λούσι, ο Ρίκι, η Έθελ και ο Φρεντ μπλέκουν σε ξεκαρδιστικές καταστάσεις, γεμάτες παρεξηγήσεις και ανατροπές.</desc>
+    <category lang="el">Κωμωδία</category>
+    <category lang="el">Τηλεοπτική σειρά</category>
+    <icon src="https://i.postimg.cc/TPWxGZ3x/MV5BOGRm-Mjkw-NTIt-Mj-Qy-Zi00ZWU4LTgz-Nz-It-ZTMw-YWMw-Nz-E4ZDI2Xk-Ey-Xk-Fqc-Gc-V1.jpg"/>
+  </programme>
+
+  <programme start="20261210000000 +0200" stop="20991231235959 +0200" channel="inkmaster.motto">
+    <title lang="el">Μαραθώνιος Ink Master</title>
+    <desc lang="el">Κορυφαίοι tattoo artists αναμετρώνται σε απαιτητικές δοκιμασίες δημιουργικότητας, τεχνικής και αντοχής. Εντυπωσιακά τατουάζ, σκληρή κριτική και έντονος ανταγωνισμός για τον πολυπόθητο τίτλο του Ink Master.</desc>
+    <category lang="el">Reality</category>
+    <category lang="el">Διαγωνισμός</category>
+    <icon src="https://i.postimg.cc/zf1Nzxbj/3go3Ymx5Gp-QPe-LIuvp-CKyncd-Fi-K.webp"/>
+  </programme>
+
+  <programme start="20261210000000 +0200" stop="20991231235959 +0200" channel="pawnstars.motto">
+    <title lang="el">Μαραθώνιος Pawn Stars</title>
+    <desc lang="el">Στο διασημότερο ενεχυροδανειστήριο του Λας Βέγκας, σπάνια αντικείμενα, ιστορικά κειμήλια και απρόσμενοι θησαυροί περνούν από τα χέρια των ειδικών. Απίθανες διαπραγματεύσεις, χιούμορ και συναρπαστικές ιστορίες πίσω από κάθε αντικείμενο.</desc>
+    <category lang="el">Reality</category>
+    <category lang="el">Συλλεκτικά αντικείμενα</category>
+    <icon src="https://i.postimg.cc/6pWSYFvR/131220180519-pawn-stars-12202013.jpg"/>
+  </programme>
+
+  <programme start="20261210000000 +0200" stop="20991231235959 +0200" channel="rupaulsdragrace.motto">
+    <title lang="el">Μαραθώνιος RuPaul’s Drag Race</title>
+    <desc lang="el">Λάμψη, υπερβολή, εκρηκτικές προσωπικότητες και ατελείωτο δράμα! Η RuPaul αναζητά την επόμενη drag superstar μέσα από θεαματικές εμφανίσεις, δημιουργικές δοκιμασίες και αξέχαστες lip-sync μονομαχίες. May the best drag queen win!</desc>
+    <category lang="el">Reality</category>
+    <category lang="el">Μόδα</category>
+    <category lang="el">Διαγωνισμός</category>
+    <icon src="https://i.postimg.cc/PJMyDrK7/RDR11.webp"/>
+  </programme>
+
+  <programme start="20261210000000 +0200" stop="20991231235959 +0200" channel="thevoiceuk.motto">
+    <title lang="el">Μαραθώνιος The Voice UK</title>
+    <desc lang="el">Εντυπωσιακές φωνές, συγκινητικές ερμηνείες και ανατρεπτικές μουσικές μονομαχίες. Από τις χαρακτηριστικές blind auditions μέχρι τις μεγάλες εμφανίσεις στη σκηνή, ταλαντούχοι τραγουδιστές διεκδικούν την ευκαιρία να πραγματοποιήσουν το όνειρό τους.</desc>
+    <category lang="el">Reality</category>
+    <category lang="el">Μουσικός διαγωνισμός</category>
+    <icon src="https://i.postimg.cc/nz4G8h8Q/The-Voice-UK-semi-finals-e59a391.jpg"/>
   </programme>
 
 </tv>
