@@ -31,6 +31,14 @@
     <display-name>THE VOICE</display-name>
   </channel>
 
+  <channel id="hotincleveland.motto">
+    <display-name>HOT IN CLEVELAND</display-name>
+  </channel>
+
+  <channel id="absolutelyfabulous.motto">
+    <display-name>ABSOLUTELY FABULOUS</display-name>
+  </channel>
+
   <programme start="20261124000000 +0200" stop="20991231235959 +0200" channel="goldengirls.motto">
     <title lang="el">Μαραθώνιος The Golden Girls</title>
     <desc lang="el">Η Ντόροθι, η Ρόουζ, η Μπλανς και η Σοφία σε έναν ατελείωτο μαραθώνιο γέλιου! Συνεχόμενα επεισόδια της αγαπημένης κωμικής σειράς, 24 ώρες το 24ωρο, 7 ημέρες την εβδομάδα, μόνο για τα μάτια του Θοδωρούλη!</desc>
@@ -85,6 +93,22 @@
     <category lang="el">Reality</category>
     <category lang="el">Μουσικός διαγωνισμός</category>
     <icon src="https://i.postimg.cc/nz4G8h8Q/The-Voice-UK-semi-finals-e59a391.jpg"/>
+  </programme>
+
+  <programme start="20261124000000 +0200" stop="20991231235959 +0200" channel="hotincleveland.motto">
+    <title lang="el">Μαραθώνιος Hot in Cleveland</title>
+    <desc lang="el">Η Μέλανι, η Τζόι και η Βικτόρια εγκαταλείπουν τη λάμψη του Χόλιγουντ και ανακαλύπτουν ότι στο Κλίβελαντ είναι ακόμη περιζήτητες! Μαζί με την αθεόφοβη Έλκα, μπλέκουν σε ερωτικές περιπέτειες, απίθανες παρεξηγήσεις και ξεκαρδιστικά ευτράπελα. 24 ώρες το 24ωρο, 7 ημέρες την εβδομάδα, αποκλειστικά για τον Θοδωρούλη!</desc>
+    <category lang="el">Κωμωδία</category>
+    <category lang="el">Τηλεοπτική σειρά</category>
+    <icon src="https://i.postimg.cc/zGj68v1Q/Tesseris-philes-se-zesto-stigmiotypo.png"/>
+  </programme>
+
+  <programme start="20261124000000 +0200" stop="20991231235959 +0200" channel="absolutelyfabulous.motto">
+    <title lang="el">Μαραθώνιος Absolutely Fabulous</title>
+    <desc lang="el">Sweetie, darling! Η Εντίνα και η Πάτσι παραδίδουν μαθήματα μόδας, σαμπάνιας, υπερβολής και πλήρους απουσίας αυτογνωσίας. Η Σάφι προσπαθεί μάταια να τις συνεφέρει, ενώ εκείνες αντιμετωπίζουν κάθε κρίση με ένα ακόμη ποτήρι σαμπάνια. Absolutely fabulous, 24 ώρες το 24ωρο, 7 ημέρες την εβδομάδα, αποκλειστικά για τον Θοδωρούλη, darling!</desc>
+    <category lang="el">Κωμωδία</category>
+    <category lang="el">Τηλεοπτική σειρά</category>
+    <icon src="https://i.postimg.cc/jSxwLgG6/Kast-tou-Absolutely-Fabulous-se-roz-phonto.png"/>
   </programme>
 
 </tv>
